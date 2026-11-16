@@ -3,8 +3,6 @@
 ## Project Overview
 HTML to image rendering service on Cloudflare Workers using Puppeteer for serverless image generation.
 
-**Linear Project**: `image-renderer-573f8d7ac5bb`
-
 ## Core Features
 - Convert HTML content to PNG/JPEG images
 - Custom CSS styling support
@@ -70,9 +68,6 @@ npm run deploy       # Deploy to CF Workers
 - CPU time: $0.02/100K GB-seconds
 - Puppeteer memory: ~50-100MB/render
 - **Expected**: $0.10-0.50 per 1,000 renders
-
-## Project Management
-Track issues, features, and bugs in Linear project `image-renderer-573f8d7ac5bb`.
 
 ## Key Considerations
 - Optimize HTML for rendering performance
