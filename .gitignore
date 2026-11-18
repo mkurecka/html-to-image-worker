@@ -96,3 +96,6 @@ test-variables*
 test-api-variables*
 test-chart-final*
 test_template*
+
+# Claude Code session logs
+.claude/session-log.jsonl
